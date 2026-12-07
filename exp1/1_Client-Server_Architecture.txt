@@ -1,0 +1,43 @@
+Experiment : 1
+
+Title: Explain Client-Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+Aim:
+To understand client-server architecture and see how HTTP requests and responses work in a browser.
+
+Theory:
+Client-server architecture is a way in which two systems communicate with each other. The client sends a request and the server gives a response. A web browser is an example of a client.
+
+HTTP stands for Hypertext Transfer Protocol. It is used for communication between the browser and the web server. GET request is used to get data from the server and POST request is used to send data to the server.
+
+In this practical, we use a small HTML page to send GET and POST requests. We can check these requests in the Network tab of browser Developer Tools.
+
+Requirements:
+1. Google Chrome or any other web browser
+2. Text editor
+3. Internet connection
+
+Steps:
+1. Create a file named client_server_practical.html.
+2. Write the given HTML and JavaScript code in the file and save it.
+3. Open the file in Google Chrome.
+4. Press F12 to open Developer Tools.
+5. Click on the Network tab.
+6. Click on the GET Request button on the web page.
+7. Check the request in the Network tab.
+8. Click on the request and see its method, status code, headers and response.
+9. Now click on the POST Request button.
+10. Select the new request in the Network tab.
+11. Check the request method, payload and response.
+
+Observation:
+1. GET request is used to receive data from the server.
+2. POST request is used to send data to the server.
+3. The server sends a response with a status code and data.
+4. These details can be seen in the Network tab.
+
+Result:
+In this practical, I learned about client-server architecture and observed GET and POST requests and their responses using browser Developer Tools.
+
+Note:
+The practical uses JSONPlaceholder, which is a demo website for testing API requests. The data sent through the POST request is not permanently stored.

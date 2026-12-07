@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Client Server Architecture</title>
+</head>
+<body>
+    <h1>Client-Server Architecture</h1>
+
+    <p>This practical shows how a browser sends requests to a server and gets a response.</p>
+
+    <button onclick="getData()">GET Request</button>
+    <button onclick="postData()">POST Request</button>
+
+    <h3>Response:</h3>
+    <pre id="result">Click any button to see the response.</pre>
+
+    <script>
+        // GET request to get data from the server
+        function getData() {
+            fetch("https://jsonplaceholder.typicode.com/posts/1")
+                .then(response => {
+                    return response.json();
+                })
+                .then(data => {
+                    document.getElementById("result").textContent =
+                        JSON.stringify(data, null, 2);
+                })
+                .catch(error => {
+                    document.getElementById("result").textContent = error;
+                });
+        }
+
+        // POST request to send data to the server
+        function postData() {
+            fetch("https://jsonplaceholder.typicode.com/posts", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify({
+                    title: "Practical",
+                    body: "This is a sample post request.",
+                    userId: 1
+                })
+            })
+            .then(response => {
+                return response.json();
+            })
+            .then(data => {
+                document.getElementById("result").textContent =
+                    JSON.stringify(data, null, 2);
+            })
+            .catch(error => {
+                document.getElementById("result").textContent = error;
+            });
+        }
+    </script>
+</body>
+</html>
